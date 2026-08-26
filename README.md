@@ -37,14 +37,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=chirag-jaiswal-git&show_icons=true&theme=default" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chirag-jaiswal-git" alt="GitHub Streak" height="165"/>
-</p>
-
----
 
 ### 🤝 Let's Connect
 
