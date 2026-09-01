@@ -1,90 +1,52 @@
-<h1 align="center">Hi 👋, I'm Chirag Jaiswal</h1>
+# Welcome to Chirag's GitHub Profile 👋
 
-<h3 align="center">Aspiring MERN Stack Developer from Indore, India</h3>
+## About Me ℹ️
 
-<p align="center">
-  I build full-stack web applications with secure authentication, clean APIs,
-  and real-world features like OTP login, real-time updates, and booking systems.
-</p>
+* 🔭 I'm in my final year of B.Tech in Computer Science and Engineering at Swami Vivekanand College of Engineering, Indore
+* 🌱 I'm currently deepening my skills in the MERN stack (React.js, Node.js, Express.js, MongoDB) along with Data Structures & Algorithms
+* 🏆 NPTEL Gold Medalist in Programming in Java (IIT Kharagpur) and Oracle AI Foundations Associate certified
+* 💼 Currently seeking Software Development / Full-Stack Development internship opportunities to contribute to real-world applications
 
-<p align="center">
-  <a href="https://chiragjaiswal-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-E34F26?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/chirag-jaiswal18/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/u/chirag-jaiswal/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-</p>
+## Projects 🚀
 
----
+### My Portfolio
 
-## 🛠️ Tech Stack
+* **Description:** My personal developer portfolio built to showcase my projects, skills, and resume, with dark/light theme support and animated UI.
+* **URL:** [My Portfolio](https://chiragjaiswal-portfolio.vercel.app/)
+* **Technology Stack:** React.js, Vite, Tailwind CSS, Lucide React
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
+### BookMyTurf
 
----
+* **Description:** Architected a full-stack turf booking platform enabling end-to-end venue discovery, reservation, and management. Built a passwordless Email OTP authentication flow using JWT and bcrypt, integrated Socket.IO for real-time booking alerts, and developed an Admin Dashboard with full CRUD control over listings, bookings, and refund status.
+* **URL:** [GitHub](https://github.com/chirag-jaiswal-git/BookMyTurf)
+* **Technology Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS, JWT, Socket.IO, Nodemailer
 
-## 🚀 Featured Projects
+### Forever – E-Commerce Web App
 
-### 🏟️ BookMyTurf
+* **Description:** Delivered a complete e-commerce platform covering product catalog, cart, and authentication, built on the MERN stack from scratch with RESTful CRUD APIs and a fully responsive UI.
+* **URL:** [Live Demo](https://forever-store-app.vercel.app/) · [GitHub](https://github.com/chirag-jaiswal-git/Forever-Ecommerce-WebApp)
+* **Technology Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS
 
-A full-stack MERN sports turf booking platform with secure Email OTP authentication, JWT authorization, an admin dashboard, booking management, refunds, and real-time Socket.IO notifications.
+### Frontend Projects
 
-**Tech:** React.js, Node.js, Express.js, MongoDB, JWT, Socket.IO, Nodemailer
+* **Description:** A collection of smaller frontend builds covering responsive UI, DOM manipulation, and API integration.
+* **URL:** [GitHub](https://github.com/chirag-jaiswal-git/Frontend-projects)
+* **Technology Stack:** HTML, CSS, JavaScript
 
-🔗 **Repository:** https://github.com/chirag-jaiswal-git/BookMyTurf
+## Skills & Technologies 🛠️
 
----
+* **Programming Languages:** JavaScript (ES6+), Java, HTML5, CSS3
+* **Frameworks & Libraries:** React.js, Redux, Node.js, Express.js, React Router, Tailwind CSS, Socket.IO
+* **Databases:** MongoDB
+* **Tools & Platforms:** Git, GitHub, VS Code, Postman
+* **Concepts:** Data Structures & Algorithms, OOP, MVC Architecture, API Integration, Authentication (JWT, OTP)
 
-### 🛒 Forever E-Commerce
+## Connect with Me 🤝
 
-A MERN-based e-commerce application with product listings, cart functionality, authentication, REST APIs, and a responsive user interface.
+Feel free to reach out through the following channels:
 
-**Tech:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS
+* [LinkedIn](https://www.linkedin.com/in/chirag-jaiswal18/)
+* [LeetCode](https://leetcode.com/u/chirag-jaiswal/)
+* [Portfolio Website](https://chiragjaiswal-portfolio.vercel.app/)
 
-🔗 **Live Demo:** https://forever-store-app.vercel.app/
-🔗 **Repository:** https://github.com/chirag-jaiswal-git/Forever-Ecommerce-WebApp
-
----
-
-### 💼 My Portfolio
-
-My personal developer portfolio showcasing my projects, technical skills, certifications, and contact information.
-
-**Tech:** React.js, Vite, Tailwind CSS
-
-🔗 **Live Website:** https://chiragjaiswal-portfolio.vercel.app/
-🔗 **Repository:** https://github.com/chirag-jaiswal-git/My-Portfolio
-
----
-
-### 🎨 Frontend Projects
-
-A collection of frontend projects focused on responsive UI development, DOM manipulation, and API integration.
-
-🔗 **Repository:** https://github.com/chirag-jaiswal-git/Frontend-projects
-
----
-
-## 🤝 Let's Connect
-
-I'm currently deepening my skills in full-stack development and looking for opportunities to contribute to real-world projects.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/chirag-jaiswal18/" target="_blank">
-    Connect with me on LinkedIn
-  </a>
-</p>
+Let's collaborate and build amazing things together! 😊
