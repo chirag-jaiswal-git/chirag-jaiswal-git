@@ -17,13 +17,13 @@
 
 ### BookMyTurf
 
-* **Description:** Architected a full-stack turf booking platform enabling end-to-end venue discovery, reservation, and management. Built a passwordless Email OTP authentication flow using JWT and bcrypt, integrated Socket.IO for real-time booking alerts, and developed an Admin Dashboard with full CRUD control over listings, bookings, and refund status.
-* **URL:** [GitHub](https://github.com/chirag-jaiswal-git/BookMyTurf)
-* **Technology Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS, JWT, Socket.IO, Nodemailer
+* **Description:** Developed a full-stack turf booking platform enabling end-to-end venue discovery, reservation, and management. Implemented secure email/password authentication using Passport.js, bcrypt, and JWT, integrated Socket.IO for real-time booking notifications to administrators, and built an Admin Dashboard with full CRUD control over venue and booking management.
+* **URL:** [Live](https://book-my-turf-jta8.vercel.app/) · [GitHub](https://github.com/chirag-jaiswal-git/BookMyTurf)
+* **Technology Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS, Passport.js, JWT, bcrypt, Socket.IO
 
 ### Forever – E-Commerce Web App
 
-* **Description:** Delivered a complete e-commerce platform covering product catalog, cart, and authentication, built on the MERN stack from scratch with RESTful CRUD APIs and a fully responsive UI.
+* **Description:** Developed a full-stack e-commerce platform covering product catalog, cart, authentication, and order management using the MERN stack, with RESTful CRUD APIs and a fully responsive UI.
 * **URL:** [Live Demo](https://forever-store-app.vercel.app/) · [GitHub](https://github.com/chirag-jaiswal-git/Forever-Ecommerce-WebApp)
 * **Technology Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS
 
@@ -39,7 +39,7 @@
 * **Frameworks & Libraries:** React.js, Redux, Node.js, Express.js, React Router, Tailwind CSS, Socket.IO
 * **Databases:** MongoDB
 * **Tools & Platforms:** Git, GitHub, VS Code, Postman
-* **Concepts:** Data Structures & Algorithms, OOP, MVC Architecture, API Integration, Authentication (JWT, OTP)
+* **Concepts:** Data Structures & Algorithms, OOP, MVC Architecture, REST APIs, API Integration, JWT Authentication
 
 ## Connect with Me 🤝
 
