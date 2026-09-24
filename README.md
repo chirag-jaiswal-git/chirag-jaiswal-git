@@ -24,7 +24,7 @@
 ### Forever – E-Commerce Web App
 
 * **Description:** Developed a full-stack e-commerce platform covering product catalog, cart, authentication, and order management using the MERN stack, with RESTful CRUD APIs and a fully responsive UI.
-* **URL:** [Live Demo](https://forever-store-app.vercel.app/) · [GitHub](https://github.com/chirag-jaiswal-git/Forever-Ecommerce-WebApp)
+* **URL:** [Live](https://forever-store-app.vercel.app/) · [GitHub](https://github.com/chirag-jaiswal-git/Forever-Ecommerce-WebApp)
 * **Technology Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS
 
 ### Frontend Projects
